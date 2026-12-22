@@ -82,8 +82,18 @@ Run the tests with `python -m pytest`.
 
 ## 📊 Results
 
-Metrics will be added after the full training run. The notebook and `src/train.py` print
-Precision, Recall, mAP50 and mAP50-95 on the validation split.
+Fine-tuned **YOLOv8s** (up to 50 epochs, image size 640) on a Kaggle Tesla T4,
+evaluated on the validation split of 440 images with 686 faces:
+
+| Metric | Value |
+|--------|-------|
+| Precision | **0.908** |
+| Recall | **0.950** |
+| mAP50 | **0.961** |
+| mAP50-95 | **0.719** |
+
+Inference takes about 7.6 ms per image on the T4. The best checkpoint was selected on this
+same split, so results on completely new photos may be somewhat lower.
 
 ## ⚠️ Limitations
 
